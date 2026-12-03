@@ -55,7 +55,7 @@ services:
       retries: 5
 
   redis:
-    image: redis:7.2-alpine@sha256:29e8589c3f9ba699b5f7aa4b3c7733c58852a3626439e619aa0ee78de08c6ca0
+    image: redis:8.12-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
     labels:
       vstore.redis.policy: a07-v1
     # Convert the live dataset before recreating an existing RDB-only instance.
