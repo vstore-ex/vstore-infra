@@ -291,7 +291,7 @@ services:
 
   certbot:
     <<: *default-hardening
-    image: certbot/certbot:v3.1.0@sha256:fb978b4fef92dc5c85cc0b908836714c600e717b52a3f74c93276eb63a9d0af9
+    image: certbot/certbot:v5.12.1@sha256:413b8d8eecba42541b89c2e0fa9bcc858ac110447371a7f4fd79b789283344dc
     restart: unless-stopped
     logging: *default-logging
     deploy:
